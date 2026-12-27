@@ -13,7 +13,7 @@
 
 ## 🧑‍💻 About Me
 
-- 🎓 Final-year undergraduate at **University of Greenwich (Vietnam)**
+- 🎓 B.Sc. in Computing (First Class Honours), **University of Greenwich (Vietnam)**
 - 👁️ Working on **Computer Vision** and **Large Language Models** research with deep learning
 - ⚙️ Building end-to-end ML systems: training, serving, monitoring, and CI/CD
 - 🗄️ Designing data pipelines (ETL/ELT, orchestration with Dagster)
